@@ -1,0 +1,17 @@
+[
+  {
+    "question": "do u love me?",
+    "options": ["LOVEYOUSOMUCH", "verymuch", "okok", "no"],
+    "answer": "no"
+  },
+  {
+    "question": "is your gf beautiful?",
+    "options": ["maybe", "depends", "who is that bitch?", "YES"],
+    "answer": "who is that bitch?"
+  },
+  {
+    "question": "how many hair does sravan has?",
+    "options": ["infinite", "16", "bald", "no hair"],
+    "answer": "bald"
+  }
+]
